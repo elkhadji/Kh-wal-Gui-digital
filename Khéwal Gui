@@ -1,0 +1,150 @@
+# Kh-wal-Gui-digital
+Jëunde AK jaye thi anam yo gaw ta ymbe
+
+
+✅ FONCTIONNALITÉS INCLUSES :
+
+Nom du site : Marché Digital Khéwal Gui
+
+Barre de navigation (accueil, produits, vendeurs, contact)
+
+Section produits populaires
+
+Section vendeurs premium (payants)
+
+Pied de page
+
+Responsive design (adapté à mobile)
+
+En français (tu peux demander une version wolof aussi)
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Marché Digital Khéwal Gui</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; }
+    header { background-color: #2c3e50; color: white; padding: 15px 20px; text-align: center; }
+    nav { background-color: #34495e; display: flex; justify-content: center; }
+    nav a { color: white; padding: 14px 20px; text-decoration: none; }
+    nav a:hover { background-color: #2c3e50; }
+
+    .hero { background: url('https://via.placeholder.com/1200x300') no-repeat center; background-size: cover; padding: 60px 20px; color: white; text-align: center; }
+    .section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    .section h2 { margin-bottom: 20px; }
+    .products, .vendors { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+
+    .card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      width: 220px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      .card { width: 100%; }
+      nav { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Marché Digital Khéwal Gui</h1>
+    <p>Le marché numérique de référence au Sénégal</p>
+  </header>
+
+  <nav>
+    <a href="#produits">Produits</a>
+    <a href="#vendeurs">Vendeurs</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h2>Bienvenue sur votre plateforme de commerce digital</h2>
+    <p>Découvrez les meilleurs produits et les vendeurs les plus fiables</p>
+  </div>
+
+  <section class="section" id="produits">
+    <h2>Produits Populaires</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://via.placeholder.com/200x150" alt="Produit 1">
+        <h3>Produit 1</h3>
+        <p>5 000 FCFA</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/200x150" alt="Produit 2">
+        <h3>Produit 2</h3>
+        <p>8 500 FCFA</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/200x150" alt="Produit 3">
+        <h3>Produit 3</h3>
+        <p>12 000 FCFA</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="vendeurs">
+    <h2>Vendeurs Premium</h2>
+    <div class="vendors">
+      <div class="card">
+        <img src="https://via.placeholder.com/200x150" alt="Vendeur 1">
+        <h3>Vendeur Alpha</h3>
+        <p>Spécialiste en électroménagers</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/200x150" alt="Vendeur 2">
+        <h3>Vendeur Beta</h3>
+        <p>Produits cosmétiques bio</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact</h2>
+    <p>📧 Email : khewal@digital.sn</p>
+    <p>📞 Téléphone : +221 77 1309014 </p>
+    <p>📍 Adresse : TOUBA, Sénégal</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Marché Digital Khéwal Gui. Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>
+
+
+---
+<div class="card">
+  <img src="images/savon-karite.jpg" alt="Savon naturel karité">
+  <h3>Savon Karité</h3>
+  <p>2 500 FCFA</p>
+</div>
+
+1. Personnalise les images (remplace les liens https://via.placeholder.com/... par de vraies images).
+
+
+
